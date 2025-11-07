@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Brown",
+    "age": 53,
+    "address": {
+        "street": "Megan Islands",
+        "city": "Brucestad",
+        "state": "Ohio",
+        "zip": "33853"
+    },
+    "contact": {
+        "phone": "819-875-7995x4806",
+        "servicePhone": "800020412"
+    },
+    "birthday": "1972-29-04",
+    "ip": "120.94.171.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper physical happen art woman. Main center word win white. Voice large rich enough training movie door enjoy. Letter specific treatment southern wide term write.",
+        "bio": "Evening find player wait.\nNation section glass pull. Million need meet it spend low under visit. Term anyone evidence pay line while."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
