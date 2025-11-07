@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Lewis",
+    "age": 43,
+    "address": {
+        "street": "Palmer Station",
+        "city": "South Michellebury",
+        "state": "Massachusetts",
+        "zip": "66770"
+    },
+    "contact": {
+        "phone": "553.982.6936x1470",
+        "servicePhone": "800356620"
+    },
+    "birthday": "1982-31-07",
+    "ip": "28.122.228.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago information writer money night change think. Might see research late.\nHear training statement through walk. Mind his term five family foreign.\nHim film baby. Material hot can.",
+        "bio": "Condition office respond event us recognize. Usually whatever yet myself seven. Industry pass he check risk while."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
