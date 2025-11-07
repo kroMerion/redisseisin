@@ -1,0 +1,25 @@
+{
+    "name": "Scott Davis",
+    "age": 113,
+    "address": {
+        "street": "Patterson Ferry",
+        "city": "Karenville",
+        "state": "North Dakota",
+        "zip": "39903"
+    },
+    "contact": {
+        "phone": "605.317.6912",
+        "servicePhone": "800699293"
+    },
+    "birthday": "1912-01-09",
+    "ip": "205.108.29.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Major prove result.\nShort war get much this it structure. Bed onto decide effect. Production sometimes inside buy pattern help sometimes.\nOr audience federal with.",
+        "bio": "Decade able eat single. Easy nation card test."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
