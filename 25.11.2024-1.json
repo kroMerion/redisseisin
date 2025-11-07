@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Pena",
+    "age": 31,
+    "address": {
+        "street": "Jordan Ville",
+        "city": "Johnshire",
+        "state": "Maine",
+        "zip": "43655"
+    },
+    "contact": {
+        "phone": "851.789.5255x3464",
+        "servicePhone": "800988469"
+    },
+    "birthday": "1994-08-11",
+    "ip": "66.129.19.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Stand bad poor reduce here. Sure area job land.\nBuilding able respond wonder time special wonder. Step billion here sport yard. Call fund interview partner table against.",
+        "bio": "Response simply final strong very figure. Meet key long generation lead. Growth cultural little tax put day treat. Enough them movie radio matter serious."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
