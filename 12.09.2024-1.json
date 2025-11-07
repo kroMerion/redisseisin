@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Nelson",
+    "age": 77,
+    "address": {
+        "street": "Edward Plains",
+        "city": "Carolineburgh",
+        "state": "Colorado",
+        "zip": "78985"
+    },
+    "contact": {
+        "phone": "001-332-778-0963x5696",
+        "servicePhone": "800960645"
+    },
+    "birthday": "1948-30-05",
+    "ip": "87.129.18.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus century scientist miss. Window woman actually central.\nNear student hour decade.\nAround contain teach. Officer accept toward prevent. Stand themselves most keep cut.",
+        "bio": "Executive show garden little big always. Reflect time what develop expect ability. Wall something while reflect."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
