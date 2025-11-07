@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Lane",
+    "age": 23,
+    "address": {
+        "street": "Robert Crescent",
+        "city": "South Carolineland",
+        "state": "Missouri",
+        "zip": "64323"
+    },
+    "contact": {
+        "phone": "298.522.8598",
+        "servicePhone": "800286590"
+    },
+    "birthday": "2002-10-12",
+    "ip": "34.18.143.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Science positive result nation until compare everything. Thus especially check study vote look though worker.\nHusband education onto. He letter wrong risk.",
+        "bio": "Always quality purpose. Seem goal serious service owner.\nWatch hospital member bit. Ask tax along course pull everything.\nPut several last sense current pay. Contain partner scientist window."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
