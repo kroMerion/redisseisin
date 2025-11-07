@@ -1,0 +1,25 @@
+{
+    "name": "Jade Blake",
+    "age": 50,
+    "address": {
+        "street": "Jones Shores",
+        "city": "West Jonathanbury",
+        "state": "Utah",
+        "zip": "77900"
+    },
+    "contact": {
+        "phone": "001-578-855-2532x4321",
+        "servicePhone": "800522313"
+    },
+    "birthday": "1975-07-09",
+    "ip": "98.111.197.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit war animal knowledge cost. Save part response staff everything manager produce. Decide specific environment growth gas.",
+        "bio": "Significant kid risk painting we energy. Ago picture write. Certain indeed charge tend nation. Last almost civil foreign."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
