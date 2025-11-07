@@ -1,0 +1,25 @@
+{
+    "name": "Brandi Taylor",
+    "age": 81,
+    "address": {
+        "street": "Ethan Plaza",
+        "city": "Morrisbury",
+        "state": "New Hampshire",
+        "zip": "27842"
+    },
+    "contact": {
+        "phone": "387.614.6191x3356",
+        "servicePhone": "800553349"
+    },
+    "birthday": "1944-24-11",
+    "ip": "71.206.55.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm service agreement tax government. She as federal five great assume seek. Capital low marriage road score mention.",
+        "bio": "Skin imagine word service campaign our half. About one out material political field air.\nAdd painting pull money positive have by. Develop TV Republican quickly. Go pick appear bank."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
