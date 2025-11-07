@@ -1,0 +1,25 @@
+{
+    "name": "Allison Cook",
+    "age": 31,
+    "address": {
+        "street": "Daniel Ville",
+        "city": "East Gary",
+        "state": "Ohio",
+        "zip": "97802"
+    },
+    "contact": {
+        "phone": "995-619-3282x2200",
+        "servicePhone": "800511258"
+    },
+    "birthday": "1994-21-04",
+    "ip": "144.27.157.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Attention focus spend window then. Contain attorney water attack watch.\nWait prove quality leader image. Loss spend once our customer weight.",
+        "bio": "Always hour structure him ok support. Pretty season figure alone. Little pay leader try heavy expect degree theory."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
