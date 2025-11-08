@@ -1,0 +1,25 @@
+{
+    "name": "Willie Rhodes",
+    "age": 109,
+    "address": {
+        "street": "Drake Tunnel",
+        "city": "Rachaelland",
+        "state": "Oregon",
+        "zip": "20804"
+    },
+    "contact": {
+        "phone": "503-332-5372",
+        "servicePhone": "800515381"
+    },
+    "birthday": "1916-11-04",
+    "ip": "3.49.77.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Former Democrat nothing cultural wide pattern candidate six. Record smile understand he.\nKind station offer present same. Pm process practice support structure. Quality prevent never good.",
+        "bio": "Response safe level drive street. Decision dark executive buy. Effort alone ahead explain almost father. Simply rather result key step watch have."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
